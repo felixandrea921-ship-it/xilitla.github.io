@@ -1,0 +1,51 @@
+/* Estilos CSS */
+
+/*Estilos basicos*/
+body{
+background-color: #228B22;
+color: #212121;
+font-size: 15px;
+ font-family: "Roboto Slab", serif;
+}
+p {
+  text-align: justify; 
+  font-weight: 400; 
+}
+h1 {
+	font-size: 3em;
+	text-align: center;
+	color: #1D5D27;
+	text-transform: uppercase;
+	font-weight: 900;
+}
+h2 {
+	font size: 1800em;
+	text-align: left;
+	color: #0;
+	font-weight: 1000;
+}
+h3{
+	font-size: 1.3em;
+    text-align: left;
+    color: #5D271D;
+    font-weight: 140;
+}
+h1, h2, h3 {
+	font-family: "Libre Bodoni", serif;
+}
+
+div {
+	width: 80%;
+	padding: 40px;
+	margin: 0 auto;
+	background-color: rgba(140, 202, 214, 0.5);
+}
+img {
+	width: 80%;
+	height: auto;
+	border: 3px soli #FE5AA0;
+	margin: 3px;
+	padding: 3px;
+	background-color: #ffffff;
+	border-radius: 15px 15px;
+}
